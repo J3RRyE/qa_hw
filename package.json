@@ -1,0 +1,16 @@
+{
+  "name": "playground-web-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "report": "allure generate test-results/allure --clean --single-file --output allure-report",
+    "report:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "allure-commandline": "2.32.0",
+    "allure-playwright": "3.4.2"
+  }
+}
